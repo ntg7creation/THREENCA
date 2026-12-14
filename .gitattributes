@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+
+# Preserve upstream downloads byte for byte on Windows.
+references/browser/** -text
+public/models/** -text
+public/licenses/*.txt -text

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DyNCA × Three.js · Flames</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>
+          <svg viewBox="0 0 23 23" aria-hidden="true" fill="currentColor">
+            <path d="M0 8h6v6H0zM8 8h6v6H8zM8 0h6v6H8zM16 0h6v6h-6zM16 16h6v6h-6zM0 16h6v6H0z"/>
+          </svg>
+          DyNCA <span>×</span> Three.js
+        </h1>
+        <div class="controls">
+          <button id="toggle" disabled>
+            <svg class="pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path d="M3 2h3.5v12H3zm6.5 0H13v12H9.5z"/>
+            </svg>
+            <svg class="play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path d="M3 1.5L14 8 3 14.5z"/>
+            </svg>
+            <span>Pause</span>
+          </button>
+          <button id="reset" disabled>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 2v4h4M2.4 6A6 6 0 1 1 2.5 11"/>
+            </svg>
+            Reset
+          </button>
+        </div>
+      </header>
+      <section aria-label="One shared DyNCA texture">
+        <figure>
+          <div class="view" id="preview" aria-label="Click or drag to erase cells and watch them regenerate"></div>
+          <figcaption>Raw texture <small>Flames · 128 × 128 · Click or drag to erase</small></figcaption>
+        </figure>
+        <figure>
+          <div class="view" id="orbit" aria-label="Drag to orbit the sphere, scroll to zoom"></div>
+          <figcaption>Three.js sphere <small>Drag to orbit · Scroll to zoom</small></figcaption>
+        </figure>
+        <canvas aria-label="Live DyNCA output on a flat surface and a rotating sphere"></canvas>
+        <p id="status" role="status">Loading Flames…</p>
+      </section>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
